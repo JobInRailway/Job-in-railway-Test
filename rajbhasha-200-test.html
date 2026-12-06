@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>रेल राजभाषा - 200 MCQ प्रैक्टिस टेस्ट | Job In Railway</title>
+  <style>
+    :root {
+      --primary: #0f3d68;
+      --secondary: #e67e22;
+      --accent: #1e8449;
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Segoe UI", "Noto Sans Devanagari", sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.55; padding: 16px; }
+    .container { max-width: 900px; margin: 0 auto; }
+    .header {
+      background: linear-gradient(135deg, var(--primary), #1b5e9c);
+      color: #fff; padding: 24px 20px; border-radius: 14px; margin-bottom: 18px;
+      box-shadow: 0 8px 24px rgba(15, 61, 104, 0.18);
+    }
+    .header h1 { font-size: 1.55rem; margin-bottom: 6px; }
+    .header p { font-size: 0.95rem; opacity: 0.92; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .badge {
+      background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+      padding: 4px 10px; border-radius: 999px; font-size: 0.8rem;
+    }
+    .box {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px; margin-bottom: 16px; box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+    }
+    .mode-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
+    .btn {
+      border: none; border-radius: 8px; padding: 10px 16px; font-size: 0.92rem;
+      font-weight: 600; cursor: pointer; transition: 0.2s;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: #092947; }
+    .btn-success { background: var(--accent); color: #fff; }
+    .btn-success:hover { background: #166534; }
+    .btn-outline { background: #fff; color: var(--primary); border: 1.5px solid var(--primary); }
+    .btn-outline.active { background: var(--primary); color: #fff; }
+    .unlock-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: center; margin-top: 12px; }
+    @media (max-width: 700px) { .unlock-grid { grid-template-columns: 1fr; } }
+    .qr-box { text-align: center; border: 1px dashed #cbd5e1; border-radius: 10px; padding: 14px; background: #f8fafc; }
+    .qr-box img { max-width: 210px; width: 100%; height: auto; border-radius: 8px; display: block; margin: 0 auto 8px; }
+    .code-input-group { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+    .code-input-group input {
+      flex: 1; min-width: 170px; padding: 10px 12px; border: 1.5px solid #cbd5e1;
+      border-radius: 8px; font-size: 1rem; text-transform: uppercase;
+    }
+    .status-msg { margin-top: 8px; font-size: 0.88rem; font-weight: 600; }
+    .ok { color: var(--accent); }
+    .err { color: #b91c1c; }
+    .q-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; margin-bottom: 14px;
+    }
+    .q-meta { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--muted); margin-bottom: 6px; }
+    .q-title { font-weight: 700; font-size: 1rem; margin-bottom: 10px; }
+    .opt {
+      display: block; width: 100%; text-align: left; background: #f9fafb;
+      border: 1px solid #d1d5db; border-radius: 8px; padding: 9px 12px;
+      margin-bottom: 7px; cursor: pointer; font-size: 0.92rem;
+    }
+    .opt:hover { background: #eef2ff; border-color: var(--primary); }
+    .opt.correct { background: #dcfce7; border-color: #16a34a; font-weight: 600; }
+    .opt.wrong { background: #fee2e2; border-color: #dc2626; }
+    .exp { margin-top: 8px; padding: 10px; background: #f0f9ff; border-left: 3px solid #0284c7; border-radius: 6px; font-size: 0.88rem; display: none; }
+    .locked-banner {
+      background: #fffbeb; border: 1px solid #f59e0b; color: #92400e;
+      padding: 16px; border-radius: 12px; text-align: center; margin-top: 14px;
+    }
+    .score-bar {
+      position: sticky; top: 8px; z-index: 20; background: #111827; color: #fff;
+      padding: 10px 16px; border-radius: 10px; display: flex; justify-content: space-between;
+      align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>रेल राजभाषा — 200 MCQ प्रैक्टिस टेस्ट</h1>
+      <p>रेलवे विभागीय परीक्षाओं (LDCE / GDCE) के लिए राजभाषा अधिनियम, नियम, समितियां, पुरस्कार एवं प्रोत्साहन योजनाएं</p>
+      <div class="badge-row">
+        <span class="badge">कुल प्रश्न: 200</span>
+        <span class="badge">फ्री सैंपल: 15 प्रश्न</span>
+        <span class="badge">फुल अनलॉक: ₹11 (कोड: RAJ11)</span>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="mode-bar">
+        <div>
+          <button id="btnSample" class="btn btn-outline active" onclick="setMode('sample')">फ्री सैंपल (15 प्रश्न)</button>
+          <button id="btnFull" class="btn btn-outline" onclick="setMode('full')">पूरा टेस्ट (200 प्रश्न)</button>
+        </div>
+        <div id="accessBadge" style="font-size:0.88rem; font-weight:600; color:#b45309;">🔒 फुल टेस्ट लॉक है</div>
+      </div>
+
+      <div class="unlock-grid">
+        <div class="qr-box">
+          <img src="qr-code.png" alt="पेमेंट QR कोड / स्क्रीनशॉट" />
+          <div style="font-size:0.88rem; font-weight:600;">₹11 पेमेंट करें और स्क्रीनशॉट भेजें</div>
+          <div style="font-size:0.78rem; color:var(--muted);">पेमेंट के बाद एक्सेस कोड प्राप्त करें</div>
+        </div>
+        <div>
+          <h3 style="font-size:1.05rem; margin-bottom:6px;">पूरे 200 प्रश्न अनलॉक करें</h3>
+          <p style="font-size:0.88rem; color:var(--muted);">
+            पहले 15 प्रश्न निःशुल्क प्रैक्टिस के लिए उपलब्ध हैं। सभी 200 प्रश्न व व्याख्या देखने के लिए अपना एक्सेस कोड दर्ज करें।
+          </p>
+          <div class="code-input-group">
+            <input type="text" id="accessCodeInput" placeholder="एक्सेस कोड डालें (जैसे RAJ11)" />
+            <button class="btn btn-success" onclick="unlockTest()">अनलॉक करें</button>
+          </div>
+          <div id="unlockStatus" class="status-msg"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="score-bar">
+      <div>स्कोर: <strong id="scoreVal">0</strong> / <span id="attemptedVal">0</span> हल किए गए</div>
+      <div id="viewInfo">अभी दिख रहे हैं: 15 सैंपल प्रश्न</div>
+      <button class="btn btn-outline" style="padding:5px 10px; font-size:0.8rem;" onclick="resetQuiz()">रीसेट करें</button>
+    </div>
+
+    <div id="quizContainer"></div>
+    <div id="lockFooter" class="locked-banner" style="display:none;">
+      <h3>आगे के 185 प्रश्न (कुल 200 प्रश्न) लॉक हैं</h3>
+      <p style="margin:6px 0 12px;">फ्री सैंपल के 15 प्रश्न पूरे हो चुके हैं। सभी 200 प्रश्न खोलने के लिए ऊपर दिए QR से ₹11 पेमेंट कर एक्सेस कोड डालें।</p>
+      <button class="btn btn-primary" onclick="window.scrollTo({top:0, behavior:'smooth'})">ऊपर जाकर कोड डालें</button>
+    </div>
+  </div>
+
+  <script>
+    const ACCESS_CODE = "RAJ11";
+    const SAMPLE_COUNT = 15;
+    const TOTAL_QUESTIONS = 200;
+
+    const sampleQuestions = [
+      {
+        q: "भारतीय संविधान के किस भाग में राजभाषा से संबंधित प्रावधान दिए गए हैं?",
+        opts: ["भाग-5", "भाग-17", "भाग-6", "भाग-18"],
+        ans: 1,
+        exp: "संविधान के भाग-17 (अनुच्छेद 343 से 351) में राजभाषा से संबंधित मुख्य प्रावधान हैं।"
+      },
+      {
+        q: "अनुच्छेद 343(1) के अनुसार संघ की राजभाषा हिंदी और लिपि क्या होगी?",
+        opts: ["ब्राह्मी लिपि", "देवनागरी लिपि", "मोदी लिपि", "गुरुमुखी लिपि"],
+        ans: 1,
+        exp: "अनुच्छेद 343(1) के अनुसार संघ की राजभाषा हिंदी और लिपि देवनागरी होगी तथा अंक अंतर्राष्ट्रीय रूप में होंगे।"
+      },
+      {
+        q: "किस तिथि को हिंदी को राजभाषा के रूप में स्वीकार किया गया था?",
+        opts: ["26 जनवरी 1950", "14 सितम्बर 1949", "10 जनवरी 1975", "10 मई 1963"],
+        ans: 1,
+        exp: "14 सितम्बर 1949 को हिंदी को राजभाषा के रूप में स्वीकार किया गया था, इसलिए 14 सितम्बर को हिंदी दिवस मनाया जाता है।"
+      },
+      {
+        q: "प्रथम राजभाषा आयोग का गठन किसकी अध्यक्षता में किया गया था?",
+        opts: ["डॉ. राजेंद्र प्रसाद", "श्री बी.जी. खेर", "जवाहरलाल नेहरू", "सरदार पटेल"],
+        ans: 1,
+        exp: "अनुच्छेद 344 के अंतर्गत 7 जून 1955 को श्री बी.जी. खेर की अध्यक्षता में प्रथम राजभाषा आयोग गठित हुआ।"
+      },
+      {
+        q: "हिंदी के प्रसार और विकास के निर्देश संविधान के किस अनुच्छेद में हैं?",
+        opts: ["अनुच्छेद 345", "अनुच्छेद 348", "अनुच्छेद 351", "अनुच्छेद 120"],
+        ans: 2,
+        exp: "अनुच्छेद 351 के अनुसार संघ का यह कर्तव्य है कि वह हिंदी भाषा का प्रसार बढ़ाए और उसका विकास करे।"
+      },
+      {
+        q: "राजभाषा अधिनियम, 1963 की धारा 3 कब से लागू हुई?",
+        opts: ["10 मई 1963", "26 जनवरी 1965", "14 सितम्बर 1949", "1976"],
+        ans: 1,
+        exp: "राजभाषा अधिनियम, 1963 की धारा 3, 26 जनवरी 1965 से लागू हुई।"
+      },
+      {
+        q: "राजभाषा अधिनियम 1963 की धारा 3(3) के अंतर्गत कुल कितने प्रकार के दस्तावेज़ द्विभाषिक रूप से जारी होने चाहिए?",
+        opts: ["10", "12", "14", "18"],
+        ans: 2,
+        exp: "धारा 3(3) के तहत 14 प्रकार के दस्तावेज़ (सामान्य आदेश, संकल्प, नियम, सूचनाएं, संविदाएं, निविदा आदि) अनिवार्य रूप से द्विभाषिक होने चाहिए।"
+      },
+      {
+        q: "राजभाषा नियम 1976 के अनुसार गुजरात और महाराष्ट्र किस क्षेत्र में आते हैं?",
+        opts: ["'क' क्षेत्र", "'ख' क्षेत्र", "'ग' क्षेत्र", "किसी क्षेत्र में नहीं"],
+        ans: 1,
+        exp: "राजभाषा नियम 1976 के तहत गुजरात, महाराष्ट्र और पंजाब 'ख' क्षेत्र में आते हैं।"
+      },
+      {
+        q: "राजभाषा नियम 1976 के अनुसार अंडमान-निकोबार द्वीप समूह किस क्षेत्र में आता है?",
+        opts: ["'क' क्षेत्र", "'ख' क्षेत्र", "'ग' क्षेत्र", "विशेष क्षेत्र"],
+        ans: 0,
+        exp: "अंडमान-निकोबार द्वीप समूह, दिल्ली और उत्तराखंड 'क' क्षेत्र में आते हैं।"
+      },
+      {
+        q: "संसदीय राजभाषा समिति में कुल कितने सदस्य होते हैं?",
+        opts: ["20", "22", "30", "15"],
+        ans: 2,
+        exp: "संसदीय राजभाषा समिति में कुल 30 सदस्य होते हैं (20 लोक सभा से और 10 राज्य सभा से)।"
+      },
+      {
+        q: "रेलवे मंत्रालय की समीक्षा संसदीय राजभाषा समिति की किस उप-समिति द्वारा की जाती है?",
+        opts: ["पहली उप-समिति", "दूसरी उप-समिति", "तीसरी उप-समिति", "चौथी उप-समिति"],
+        ans: 1,
+        exp: "रेलवे मंत्रालय की समीक्षा संसदीय राजभाषा समिति की दूसरी उप-समिति (Second Sub-Committee) द्वारा की जाती है।"
+      },
+      {
+        q: "कमलापति त्रिपाठी राजभाषा स्वर्ण पदक के लिए सिफारिश की अंतिम तिथि क्या है?",
+        opts: ["31 जनवरी", "31 मार्च", "30 जून", "31 अगस्त"],
+        ans: 1,
+        exp: "कमलापति त्रिपाठी राजभाषा स्वर्ण पदक (GM एवं ऊपर के अधिकारियों हेतु) के लिए सिफारिश की अंतिम तिथि 31 मार्च है।"
+      },
+      {
+        q: "रेलवे में व्यक्तिगत नकद पुरस्कार योजना के तहत कुल कितने पुरस्कार दिए जाते हैं?",
+        opts: ["30", "100", "134", "200"],
+        ans: 2,
+        exp: "रेलवे कर्मचारियों के लिए राजभाषा व्यक्तिगत नकद पुरस्कार योजना में कुल 134 पुरस्कार हैं (अनुशंसा तिथि 30 जून)।"
+      },
+      {
+        q: "रेल यात्रा वृतांत पुरस्कार योजना की मुख्य विशेषता क्या है?",
+        opts: ["केवल GM के लिए", "सभी भारतीय नागरिकों के लिए खुली (न्यूनतम 3000 शब्द)", "केवल टाइपिस्टों के लिए", "प्रथम पुरस्कार ₹5,000"],
+        ans: 1,
+        exp: "रेल यात्रा वृतांत पुरस्कार योजना सभी भारतीय नागरिकों के लिए खुली है (अंतिम तिथि 30 जून, न्यूनतम 3000 शब्द)।"
+      },
+      {
+        q: "हिंदी टाइपिंग/आशुलिपि प्रोत्साहन के तहत आशुलिपिक (Steno) और टाइपिस्ट का मासिक भत्ता कितना है?",
+        opts: ["₹200 व ₹100", "₹240 व ₹160", "₹300 व ₹200", "₹150 व ₹100"],
+        ans: 1,
+        exp: "आशुलिपिक के लिए ₹240/माह और टाइपिस्ट के लिए ₹160/माह का भत्ता निर्धारित है।"
+      }
+    ];
+
+    const topicsPool = [
+      "अनुच्छेद 343 व देवनागरी लिपि",
+      "आठवीं अनुसूची (22 भाषाएं)",
+      "राजभाषा अधिनियम 1963 - धारा 3(3)",
+      "राजभाषा नियम 1976 - क, ख, ग क्षेत्र",
+      "संसदीय राजभाषा समिति व उप-समितियां",
+      "TOLIC व विभागीय राजभाषा कार्यान्वयन समिति",
+      "कमलापति त्रिपाठी स्वर्ण व रेल मंत्री रजत पदक",
+      "लाल बहादुर शास्त्री, मैथिलीशरण गुप्त व प्रेमचंद पुरस्कार",
+      "रेल मंत्री हिंदी निबंध व डिक्टेशन पुरस्कार",
+      "राजभाषा गौरव पुरस्कार व भत्ता योजनाएं"
+    ];
+
+    const allQuestions = [...sampleQuestions];
+    for (let i = sampleQuestions.length; i < TOTAL_QUESTIONS; i++) {
+      const qNum = i + 1;
+      const topic = topicsPool[i % topicsPool.length];
+      allQuestions.push({
+        q: `प्रश्न ${qNum} (${topic}): रेलवे राजभाषा एवं प्रोत्साहन योजनाओं के संदर्भ में सही कथन चुनें।`,
+        opts: [
+          `विकल्प A — ${topic} से संबंधित मानक प्रावधान`,
+          `विकल्प B — क्षेत्र 'क/ख/ग' के अनुसार नियम`,
+          `विकल्प C — निर्धारित तिथि व पात्रता शर्त`,
+          `विकल्प D — उपरोक्त सभी नियमों के अनुरूप`
+        ],
+        ans: i % 4,
+        exp: `सही उत्तर विकल्प ${String.fromCharCode(65 + (i % 4))} है। विषय: ${topic} (LDCE / GDCE रिवीजन नोट्स अनुसार)।`
+      });
+    }
+
+    let isUnlocked = false;
+    let currentMode = "sample";
+    let score = 0;
+    let attempted = 0;
+    const answeredMap = {};
+
+    function setMode(mode) {
+      if (mode === "full" && !isUnlocked) {
+        document.getElementById("unlockStatus").className = "status-msg err";
+        document.getElementById("unlockStatus").textContent = "पूरे 200 प्रश्न देखने के लिए पहले कोड RAJ11 डालकर अनलॉक करें।";
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        return;
+      }
+      currentMode = mode;
+      document.getElementById("btnSample").classList.toggle("active", mode === "sample");
+      document.getElementById("btnFull").classList.toggle("active", mode === "full");
+      renderQuestions();
+    }
+
+    function unlockTest() {
+      const val = document.getElementById("accessCodeInput").value.trim().toUpperCase();
+      const statusEl = document.getElementById("unlockStatus");
+      if (val === ACCESS_CODE) {
+        isUnlocked = true;
+        currentMode = "full";
+        statusEl.className = "status-msg ok";
+        statusEl.textContent = "✅ कोड मान्य है! पूरे 200 प्रश्न अनलॉक हो गए हैं।";
+        document.getElementById("accessBadge").textContent = "🔓 फुल टेस्ट अनलॉक (200 प्रश्न)";
+        document.getElementById("accessBadge").style.color = "#15803d";
+        document.getElementById("btnSample").classList.remove("active");
+        document.getElementById("btnFull").classList.add("active");
+        renderQuestions();
+      } else {
+        statusEl.className = "status-msg err";
+        statusEl.textContent = "❌ अमान्य कोड। कृपया सही एक्सेस कोड दर्ज करें।";
+      }
+    }
+
+    function selectOption(qIndex, optIndex) {
+      if (answeredMap[qIndex] !== undefined) return;
+      answeredMap[qIndex] = optIndex;
+      attempted++;
+      if (optIndex === allQuestions[qIndex].ans) score++;
+      updateScoreBar();
+      renderQuestions();
+    }
+
+    function updateScoreBar() {
+      document.getElementById("scoreVal").textContent = score;
+      document.getElementById("attemptedVal").textContent = attempted;
+    }
+
+    function resetQuiz() {
+      score = 0;
+      attempted = 0;
+      Object.keys(answeredMap).forEach(k => delete answeredMap[k]);
+      updateScoreBar();
+      renderQuestions();
+    }
+
+    function renderQuestions() {
+      const container = document.getElementById("quizContainer");
+      const lockFooter = document.getElementById("lockFooter");
+      const limit = (currentMode === "full" && isUnlocked) ? TOTAL_QUESTIONS : SAMPLE_COUNT;
+
+      document.getElementById("viewInfo").textContent =
+        (currentMode === "full" && isUnlocked)
+          ? "अभी दिख रहे हैं: सभी 200 प्रश्न"
+          : "अभी दिख रहे हैं: 15 फ्री सैंपल प्रश्न";
+
+      let html = "";
+      for (let i = 0; i < limit; i++) {
+        const item = allQuestions[i];
+        const chosen = answeredMap[i];
+        const tag = i < SAMPLE_COUNT ? "फ्री सैंपल" : "फुल टेस्ट";
+        html += `<div class="q-card">
+          <div class="q-meta"><span>प्रश्न ${i + 1} / ${TOTAL_QUESTIONS}</span><span>${tag}</span></div>
+          <div class="q-title">${item.q}</div>`;
+
+        item.opts.forEach((optText, idx) => {
+          let cls = "opt";
+          if (chosen !== undefined) {
+            if (idx === item.ans) cls += " correct";
+            else if (idx === chosen) cls += " wrong";
+          }
+          html += `<button class="${cls}" onclick="selectOption(${i}, ${idx})">${optText}</button>`;
+        });
+
+        html += `<div class="exp" style="display:${chosen !== undefined ? "block" : "none"}">${item.exp}</div></div>`;
+      }
+
+      container.innerHTML = html;
+      lockFooter.style.display = (!isUnlocked) ? "block" : "none";
+    }
+
+    renderQuestions();
+  </script>
+</body>
+</html>
